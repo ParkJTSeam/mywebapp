@@ -136,7 +136,6 @@ with col_bot_right:
             st.markdown(f"**• {item['job']}**")
             st.caption(f"&nbsp;&nbsp;&nbsp;&nbsp;{item['desc']}")
             st.write("")
-```eof
 
 ### 주요 변경 사항
 * **하단 레이아웃 통일**: `st.container(border=True)`를 사용하여 '직업 분포'와 '직업 목록' 섹션을 좌우 50%씩 동일한 박스 형태의 테두리로 구성했습니다.
